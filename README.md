@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2119-a-number-after-a-double-reversal](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/2235-add-two-integers) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -173,4 +175,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0020-valid-parentheses) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
