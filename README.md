@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1486-xor-operation-in-an-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/2469-convert-the-temperature) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0268-missing-number) |
+| [1486-xor-operation-in-an-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1486-xor-operation-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
