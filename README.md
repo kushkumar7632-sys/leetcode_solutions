@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1929-concatenation-of-array) |
 | [2574-left-and-right-sum-differences](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/2574-left-and-right-sum-differences) |
 ## Binary Search
 |  |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0067-add-binary) |
 | [1920-build-array-from-permutation](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1929-concatenation-of-array) |
 ## Counting
 |  |
 | ------- |
