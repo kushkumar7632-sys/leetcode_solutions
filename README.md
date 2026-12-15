@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0724-find-pivot-index) |
+| [0733-flood-fill](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0733-flood-fill) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1672-richest-customer-wealth) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0054-spiral-matrix) |
+| [0733-flood-fill](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 ## Stack
 |  |
@@ -242,4 +244,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0496-next-greater-element-i) |
+## Depth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0733-flood-fill) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
