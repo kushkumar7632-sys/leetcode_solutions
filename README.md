@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -271,5 +272,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0206-reverse-linked-list](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/kushkumar7632-sys/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
